@@ -1,6 +1,6 @@
 {
   "show_dialog": true,
-  "app_name": "@vasanthogs",
+  "app_name": "CRACKED BY VASANTHOG",
   "developer": "@vasanthogbot",
   "telegram_link": "",
   "update_link": "",
