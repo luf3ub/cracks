@@ -1,0 +1,8 @@
+{
+  "show_dialog": true,
+  "app_name": "@vasanthogs",
+  "developer": "@vasanthogbot",
+  "telegram_link": "",
+  "update_link": "",
+  "description": "RANDIWAR"
+}
